@@ -19,5 +19,5 @@ script.js        Creature popups, quiz scoring and feedback form demo
 assets/          Images extracted from your UI design PDF
 
 The site works offline. The feedback form validates entries but sends nothing.
-The donation button shows a demo message until you replace it with the link to
-your chosen conservation organisation. The quiz uses three local questions.
+The donation button shows a demo message until it's replaced with the link to
+with the chosen conservation organisation. The quiz uses three local questions.
